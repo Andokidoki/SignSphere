@@ -1,0 +1,1 @@
+Dataset yang dipakai untuk training AI. Semua dataset dibuat sendiri dengan cara merekam gerakan dan mengubahnya menjadi numpy array
